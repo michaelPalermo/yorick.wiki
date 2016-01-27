@@ -1,5 +1,7 @@
 Welcome to the yorick wiki!
 
+instructions on using the jar files can be found [here](https://github.com/michaelPalermo/yorick/wiki/Executing-the-JAR-files)
+
 **To Do List**
 ~~1. executable jar files of programs~~    
 2. clean up code    
