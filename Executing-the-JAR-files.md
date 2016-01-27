@@ -7,7 +7,7 @@ The yorick project was created to execute from a command line and as such will n
 3. navigate to the folder the JAR file is placed in using the `cd` command.
 4. execute the program using the command `java -jar [filename.jar]`
 
-so for example save HamletWriter.jar to the desktop, open cmd, type `cd Desktop`, and then type`java -jar HamletWriter.jar`
+so for example save HamletWriter.jar and Hamlet.txt to the desktop, open cmd, type `cd Desktop`, and then type`java -jar HamletWriter.jar`
 
 **Executing the program on Mac/Linux**
 
@@ -16,4 +16,4 @@ so for example save HamletWriter.jar to the desktop, open cmd, type `cd Desktop`
 3. navigate to the folder the JAR file is placed in using the `cd` command.
 4. execute the program using the command `java -jar [filename.jar]`
 
-so for example save HamletWriter.jar to the desktop, open the terminal, type `cd Desktop`, and then type`java -jar HamletWriter.jar`
+so for example save HamletWriter.jar and Hamlet.txt to the desktop, open the terminal, type `cd Desktop`, and then type`java -jar HamletWriter.jar`
