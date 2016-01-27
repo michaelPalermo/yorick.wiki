@@ -12,8 +12,7 @@ so for example save HamletWriter.jar and Hamlet.txt to the desktop, open cmd, ty
 **Executing the program on Mac/Linux**
 
 1. download JAR file and relevant text if needed (the HamletWriter.jar requires Hamlet.txt for example)
-2. open the terminal by using the desktop search function or (for most OS's) pressing
-   Ctrl + Alt + T.
+2. open the terminal by using the desktop search function or (for most OS's) pressing the shortcut Ctrl + Alt + T.
 3. navigate to the folder the JAR file is placed in using the `cd` command.
 4. execute the program using the command `java -jar [filename.jar]`
 
